@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7e8ea;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#app {
+  position: relative;
+  width: 320px;
+  height: 450px;
+  overflow: hidden;
+  background: #fff;
+}
+.screen { position: absolute; inset: 0; }
+.screen > * { position: absolute; margin: 0; }
+.screen img, button { cursor: pointer; }
+label { padding: 2px; line-height: 1; font-size: 14px; color: rgb(51, 51, 51); overflow: hidden; }
+select, button { border: 0; font-size: 14px; color: #fff; background-color: rgb(26, 188, 156); }
+
+#screen1 { background-color: rgb(0, 251, 255); }
+[id="Poop:D"] { left: 90px; top: 30px; width: 128px; height: 128px; }
+[id="Smiley:D"] { left: 85px; top: 290px; width: 125px; height: 125px; }
+#label1 { left: 85px; top: 160px; width: 150px; height: 125px; font-size: 26px; }
+#dropdown1 { left: 115px; top: 15px; width: 200px; height: 30px; }
+
+#chart1 { left: 25px; top: 10px; width: 275px; height: 245px; }
+[id="Poop:Dlabel"] { left: 50px; top: 270px; width: 200px; height: 19px; }
+[id="smile:Dlabel"] { left: 50px; top: 335px; width: 200px; height: 20px; }
+#voteagain { left: 25px; top: 380px; width: 270px; height: 60px; padding: 0; }
